@@ -1,0 +1,201 @@
+nav {
+   background-color: rgb(46, 12, 21);
+   width: 100%;
+   padding: 15px 0;
+   position: sticky;
+   top: 0;
+   z-index: 10;
+}
+nav .label1 {
+   font-weight: bold;
+   font-family: 'Cairo' , sans-serif;
+   position: absolute;
+   left: 20px;
+   top: 50%;
+   transform: translateY(-50%);
+   color: aliceblue;
+}
+ul {
+    display: flex;
+    direction: ltr;
+    gap: clamp(20px, 6vw, 80px);
+    width: 100%;
+    margin: 0;
+    padding: 0 20px;
+    box-sizing: border-box;
+    list-style: none;
+    justify-content: flex-end;
+   }
+ul li a {
+ font-family: 'Cairo' , sans-serif;
+ color: aliceblue;
+ font-size: 15px;
+ font-weight: bold;
+ text-decoration: none;
+}
+body {
+    font-family: 'Cairo' , sans-serif;
+    padding: 0%;
+    margin: 0%;
+    background-color: rgb(0, 0, 0);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+h1{
+    font-size: 34px;
+    font-family: 'Cairo';
+    text-align: center;
+    background-color: rgb(46, 12, 21);
+    padding: 10px;
+    margin: 50px auto;
+    max-width: 1100px;
+    width: calc(100% - 40px);
+    box-sizing: border-box;
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+   
+}
+p {
+    font-size: 24px;
+    font-family: 'Cairo';
+    line-height: 1.6;
+    color: rgb(244, 244, 244);
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+    font-weight: bold;
+}
+.box1 {
+    display: flex;
+    gap: clamp(20px, 4vw, 60px);
+    max-width: 1100px;
+    margin: 40px auto 60px;
+    padding: 0 20px;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+}
+.img1,
+.img2 {
+  flex: 1 1 420px;
+  min-width: 0;
+}
+.img2 img,
+.img1 img {
+  display: block;
+  width: 100%;
+  height: 300px;
+  box-sizing: border-box;
+  object-fit: cover;
+  background-color: rgb(46, 12, 21);
+  padding: 5px;
+  border-radius: 8px;
+}
+footer {
+    background-color: rgb(46, 12, 21);
+    padding: 20px;
+    text-align: center;
+}
+footer a {
+    font-family: 'Cairo' , sans-serif;
+    color: aliceblue;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+@media (max-width: 700px) {
+    nav {
+        padding: 55px 0 12px;
+    }
+
+    nav .label1 {
+        left: 50%;
+        top: 18px;
+        transform: translateX(-50%);
+        white-space: nowrap;
+    }
+
+    ul {
+        justify-content: center;
+        padding: 0 10px;
+    }
+
+    h1 {
+        margin: 30px auto;
+        font-size: clamp(24px, 7vw, 34px);
+    }
+
+    p {
+        width: calc(100% - 40px);
+        font-size: 18px;
+    }
+
+    .box1 {
+        margin-top: 30px;
+        margin-bottom: 40px;
+    }
+
+    .img2 img,
+    .img1 img {
+        height: clamp(200px, 55vw, 300px);
+    }
+}
+.login {
+    width: calc(100% - 40px);
+    max-width: 420px;
+    margin: 0 auto 60px;
+    background-color: rgb(46, 12, 21);
+    border: 2px solid rgb(46, 12, 21);
+    border-radius: 12px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.login h2 {
+    margin: 0;
+    padding: 18px;
+    background-color: rgb(46, 12, 21);
+    color: white;
+    text-align: center;
+    font-size: 26px;
+    text-transform: uppercase;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: stretch;
+    background-color: white;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.login-form input {
+    width: 100%;
+    height: 46px;
+    padding: 10px 14px;
+    border: 1px solid rgb(46, 12, 21);
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+    font-size: 16px;
+}
+
+.login-form input:focus {
+    outline: 2px solid rgba(46, 12, 21, 0.35);
+    border-color: rgb(46, 12, 21);
+}
+
+.login-form button {
+    height: 46px;
+    border: none;
+    border-radius: 6px;
+    background-color: rgb(46, 12, 21);
+    color: white;
+    font-family: 'Cairo', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
