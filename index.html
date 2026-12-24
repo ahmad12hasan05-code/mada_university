@@ -29,11 +29,12 @@
     </div>
     <div class="login" id="login">
         <h2>LOGIN</h2>
-        <form class="login-form">
-            <input type="text" name="student-id" placeholder="الرقم الجامعي" aria-label="الرقم الجامعي" required>
+        <form class="login-form" method="post" action="api/login.php">
+            <input type="text" name="student_id" placeholder="الرقم الجامعي" aria-label="الرقم الجامعي" autocomplete="username" required>
             <input type="password" name="password" placeholder="الرمز" aria-label="الرمز" required>
             <button type="submit">LOGIN</button>
         </form>
+        <p class="login-message" aria-live="polite"></p>
     </div>
     <footer>
         <a href=""> instagram </a>

@@ -199,3 +199,131 @@ footer a {
     font-weight: bold;
     cursor: pointer;
 }
+
+.login-form button:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+.login .login-message {
+    max-width: none;
+    margin: 0;
+    padding: 0 20px 18px;
+    background-color: white;
+    color: rgb(46, 12, 21);
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.login .login-message:empty {
+    display: none;
+}
+
+.dashboard-main {
+    width: calc(100% - 40px);
+    max-width: 1100px;
+    margin: 50px auto 70px;
+}
+
+.dashboard-logout {
+    border: 0;
+    padding: 0;
+    background: transparent;
+    color: aliceblue;
+    font-family: 'Cairo', sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.dashboard-heading h1 {
+    margin: 0 auto 18px;
+}
+
+.dashboard-page .dashboard-subtitle {
+    width: 100%;
+    max-width: none;
+    margin: 0 auto 30px;
+    font-size: 20px;
+}
+
+.dashboard-page .dashboard-notice {
+    max-width: none;
+    margin: 0 0 24px;
+    padding: 14px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+    background-color: rgba(46, 12, 21, 0.65);
+    color: rgb(244, 244, 244);
+    font-size: 15px;
+    font-weight: normal;
+    text-align: right;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.dashboard-card {
+    min-width: 0;
+    padding: 28px;
+    border-top: 5px solid rgb(46, 12, 21);
+    border-radius: 10px;
+    background-color: rgb(244, 244, 244);
+    box-sizing: border-box;
+    text-align: right;
+}
+
+.dashboard-label {
+    color: rgb(85, 85, 85);
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.dashboard-value {
+    margin: 14px 0 8px;
+    color: rgb(46, 12, 21);
+    font-size: 30px;
+    line-height: 1.4;
+}
+
+.dashboard-value span {
+    font-size: 18px;
+}
+
+.dashboard-page .dashboard-detail {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    color: rgb(85, 85, 85);
+    font-size: 14px;
+    font-weight: normal;
+    text-align: right;
+}
+
+@media (max-width: 850px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .dashboard-card {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 700px) {
+    .dashboard-main {
+        margin-top: 30px;
+    }
+
+    .dashboard-page .dashboard-subtitle {
+        font-size: 18px;
+    }
+
+    .dashboard-value {
+        font-size: 26px;
+    }
+}
